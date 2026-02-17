@@ -1,0 +1,275 @@
+.checkin-container {
+  width: 100%;
+}
+
+.checkin-container .tab-view-body .css-mhc70k-MuiGrid-root>.MuiGrid-item {
+  padding-left: 0;
+}
+
+.checkin-container .box-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.checkin-container .box-container .form-box {
+  width: 100%;
+  padding: 10px;
+}
+
+.css-15jws13-MuiFormLabel-root-MuiInputLabel-root {
+  background-color: #fff;
+}
+
+.css-6lp59a {
+  margin-top: 0 !important;
+}
+
+.black-head {
+  color: black;
+}
+
+.css-1i94zf3 {
+  padding-right: 0 !important;
+}
+
+.css-71efgg-MuiButtonBase-root-MuiButton-root:hover {
+  border-color: #f5263f !important;
+  background-color: white !important;
+}
+
+.css-u88fx6-MuiButtonBase-root-MuiButton-root:hover {
+  border-color: #f5263f !important;
+  background-color: white !important;
+}
+
+.css-154xyz0-MuiInputBase-root-MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #d5263f !important;
+}
+
+.css-nnsfc0-MuiTypography-root {
+  font-family: "Montserrat", sans-serif;
+}
+
+.form-box .applied-box {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.student-container {
+  width: 300px;
+}
+
+.student-container h2 {
+  margin-bottom: 30px;
+}
+
+.tab-view-body .student-container h2 {
+  margin-bottom: 25px;
+}
+
+.student-container h2 span {
+  color: #d5263f;
+}
+
+.student-container .student-form {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.css-15jws13-MuiFormLabel-root-MuiInputLabel-root {
+  font-family: "Montserrat", sans-serif !important;
+}
+
+.css-1j5nsbu-MuiButtonBase-root-MuiButton-root:hover {
+  background-color: #d5263f !important;
+}
+
+.css-1a06pxr-MuiButtonBase-root-MuiButton-root:hover {
+  background-color: #d5263f !important;
+  border: 1px solid #d5263f !important;
+}
+
+.css-1swql01-MuiButtonBase-root-MuiButton-root:hover {
+  background-color: #d5263f !important;
+  border: 1px solid #d5263f !important;
+}
+
+.css-zl37ju-MuiButtonBase-root-MuiButton-root:hover {
+  border: 1px solid #d5263f !important;
+}
+
+.css-1wpqzf7-MuiButtonBase-root-MuiButton-root:hover {
+  border: 1px solid #d5263f !important;
+}
+
+.student-container .student-form .button {
+  margin-top: 20px;
+}
+
+.student-portal {
+  width: 100%;
+  display: flex;
+  height: 80vh;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.student-container .student-register .field-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.tab-view-body .right-box .student-container .student-register .field-container {
+  gap: 20px;
+}
+
+.student-container .student-register .field {
+  width: 300px;
+}
+
+.tab-view-body .right-box .student-container .student-register .field {
+  width: 372px;
+}
+
+.mobile-view-body .right-box .student-container .student-register .field {
+  width: 300px;
+}
+
+.home-container .right-box .student-container .student-register .button-container {
+  margin-top: 2.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.tab-view-body .right-box .student-container .student-register .button-container {
+  margin-top: 3rem;
+}
+
+.home-container .right-box .student-container .student-register .button {
+  background-color: #d5263f;
+  width: 300px;
+  height: 40px;
+}
+
+.tab-view-body .right-box .student-container .student-register .button {
+  width: 372px;
+}
+
+.mobile-view-body .right-box .student-container .student-register .button {
+  width: 300px;
+}
+
+.home-container .right-box .student-container {
+  width: 300px;
+}
+
+.tab-view-body .right-box .student-container {
+  width: 372px;
+}
+
+.mobile-view-body .right-box .student-container {
+  width: 300px;
+}
+
+.tab-view-body .right-box .student-container h2 {
+  font-size: 1.2em;
+}
+
+.tab-view-body .right-box .student-container .or-tag {
+  width: 372px;
+}
+
+.mobile-view-body .right-box .student-container .or-tag {
+  width: 300px;
+}
+
+.checkin-container .update-btn {
+  background-color: #d5263f;
+  width: 200px;
+  height: 40px;
+}
+
+.tab-registration .update-btn {
+  width: 170px;
+}
+
+.studentfeedback-container .rating-container .heading-feedback {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.mobile-studentfeedback .rating-container .heading-feedback {
+  font-size: 0.7rem;
+}
+
+.studentfeedback-container .rating-container .rating-outer {
+  padding: 1rem 0 2rem;
+}
+
+.studentfeedback-container .rating-container .button-box {
+  display: flex;
+  justify-content: center;
+  margin-top: 4rem;
+}
+
+.studentfeedback-container .button-box .done-btn {
+  background-color: #d5263f;
+  width: 150px;
+  height: 40px;
+}
+
+.mobile-studentfeedback .rating-container .rating-outer .studentrating-container .rating-behaviour {
+  font-size: 12px;
+}
+
+.css-1jy569b-MuiFormLabel-root-MuiInputLabel-root {
+  padding: 0 5px;
+  background-color: #fff;
+  font-family: "Montserrat", sans-serif;
+}
+
+.css-14s5rfu-MuiFormLabel-root-MuiInputLabel-root.Mui-error,
+.css-13rlij2-MuiFormLabel-root-MuiInputLabel-root.Mui-error {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.student-fast-track .haveAppliedToUniversity {
+  color: #d5263f;
+  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+  font-weight: 400;
+  font-size: 0.75rem;
+  line-height: 1.66;
+  letter-spacing: 0.03333em;
+  text-align: left;
+  margin-top: 3px;
+  margin-right: 14px;
+  margin-bottom: 0;
+  margin-left: 14px;
+}
+
+.student-fast-track .yes {
+  width: 50px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.yes:hover, .no:hover {
+  color: white;
+  background-color: #d5263f;
+}
+
+#study {
+  background-color: white;
+  padding: 0 0.3rem;
+}
+
+.css-zspdyg-MuiFormLabel-root-MuiInputLabel-root.Mui-focused {
+  color: #d5263f;
+}

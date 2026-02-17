@@ -1,0 +1,61 @@
+.logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.logo img {
+  width: 150px;
+  height: 100%;
+}
+
+.mobile-view-logo .lg
+{
+  width: 120px;
+  height: 80%;
+}
+
+.logo .header-container
+{
+  display: flex;
+  align-items: center;
+}
+
+.mobile-view-logo .header-container .university-text
+{
+  /* display: none; */
+}
+
+.logo .header-container .text-container
+{
+  color: #d5263f;
+  margin-top: .5rem;
+}
+
+.mobile-view-logo .header-container .text-container
+{
+  font-size: 1rem;
+}
+
+.logo .header-container .text-container .university-text
+{
+  color: black;
+}
+
+.logo .header-container .icon-box-container .icon-box
+{
+  margin-left: 1rem;
+}
+
+.mobile-view-logo .header-container .icon-box-container .icon-box
+{
+  margin-left: 0.5rem;
+}
+
+.logo .header-container .icon-box-container .icon-box .outer-avatar-icon
+{
+  width: 32px;
+  height: 32px;
+  background-color: #d5263f;
+}

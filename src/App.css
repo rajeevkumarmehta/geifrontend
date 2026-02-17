@@ -1,0 +1,21 @@
+/* @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;600&display=swap"); */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: 'ZonaPro';
+  src: url('./Assets/fonts/ZonaPro-Regular.ttf') format('truetype');
+}
+
+body {
+  padding: 0.8rem 2rem;
+  /* font-family: 'ZonaPro', Arial, Helvetica, sans-serif !important; */
+}
+
+body, * {
+  font-family: 'ZonaPro', sans-serif !important;
+}

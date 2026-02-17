@@ -1,0 +1,493 @@
+.student-login {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-direction: column;
+}
+
+.UserName {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.add-delegatehead {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.interaction-head {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.delegates-box {
+  border: 2px solid black;
+  min-height: 10vh;
+  border-radius: 10px;
+}
+
+.delegates-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.tab-delegates .table-container .head-cell {
+  font-size: 0.75rem;
+}
+
+.tab-delegates .table-container .row-cell {
+  font-size: 0.75rem;
+}
+
+.data {
+  padding: 0.6rem 1rem;
+  background: gainsboro;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.adddelegate {
+  display: flex;
+  flex-direction: column;
+}
+
+.data input {
+  width: 100%;
+  padding: 0.9rem 0.5rem;
+  border-radius: 10px;
+  border: none;
+}
+
+.MuiAccordionSummary-content .user {
+  width: 50%;
+  display: flex;
+  align-items: center;
+}
+
+.data h4 {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.MuiPaper-root p {
+  /* color: white; */
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.delegate-form {
+  padding-bottom: 2rem;
+}
+
+.add {
+  padding: 2rem 0 0 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.student-list-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.student-list .table {
+  padding-top: 0.3rem;
+}
+
+.checkin-btn {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  margin-top: 40px;
+}
+
+.university-container {
+  width: 300px;
+}
+
+.tab-view-body .right-box .university-container {
+  width: 372px;
+}
+
+.mobile-view-body .right-box .university-container {
+  width: 300px;
+}
+
+.university-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.university-container h2 {
+  margin-bottom: 30px;
+}
+
+.tab-view-body .university-container h2 {
+  font-size: 1.2rem;
+}
+
+.university-container h2 span {
+  color: #d5263f;
+}
+
+.university-container .university-form .button {
+  margin-top: 2rem;
+  background-color: #d5263f;
+  width: 300px;
+  height: 40px;
+}
+
+.tab-view-body .right-box .university-container .button {
+  width: 372px;
+}
+
+.mobile-view-body .right-box .university-container .button {
+  width: 300px;
+}
+
+.details-grid {
+  padding: 3rem 0 1rem;
+}
+
+textarea {
+  width: 100%;
+  height: 10vh;
+  font-size: 16px;
+  padding: 2px 5px;
+  font-family: "Montserrat", sans-serif;
+  outline: none;
+  border: 1px solid gainsboro;
+  border-radius: 4px;
+}
+
+textarea:hover {
+  border: 1px solid #454545;
+}
+
+.drop {
+  width: 100%;
+  padding: 2rem 0;
+}
+
+.textarea {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.feedback-head {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.css-1yk1gt9-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root.Mui-focused 
+.MuiOutlinedInput-notchedOutline {
+  border-color: #d5263f;
+}
+
+.delegates .button-container {
+  padding: 1.5rem 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.mobile-delegates .button-container {
+  gap: 1rem;
+}
+
+.small-mobile-delegates .button-container {
+  gap: 1rem;
+}
+
+.button-delegate {
+  width: 150px;
+  height: 40px;
+}
+
+.mobile-delegates .button-delegate {
+  /* width: 380px;  */
+}
+
+.small-mobile-delegates .button-delegate {
+  /* width: 180px; */
+  font-size: 0.6rem;
+}
+
+.eventfeedback-outer {
+  padding: 1rem 0 2rem;
+}
+
+.eventfeedback-container  .heading-feedback
+{
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.mobile-eventfeedback .heading-feedback {
+  font-size: 0.7rem;
+}
+
+.mobile-eventfeedback .eventfeedback-outer .ratingfeedback-container .rating-behaviour {
+  font-size: 12px;
+}
+
+.student-list .table-container {
+  min-width: 650px;
+}
+
+.student-list .table-container .refresh-btn {
+  cursor: pointer;
+  appearance: none;
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+.student-list .table-container .table-body {
+  background-color: #f0f0f0;
+}
+
+.student-list .table-container .head-cell {
+  font-family: "Montserrat", sans-serif;
+}
+
+.student-list .table-container .table-body .loader {
+  display: flex;
+  justify-content: center;
+}
+
+.tab-studentlist .table-container .head-cell {
+  font-size: 0.75rem;
+}
+
+.mobile-studentlist .table-container .head-cell {
+  padding: 5px;
+}
+
+.tab-studentlist .table-container .row-cell {
+  font-size: 0.75rem;
+}
+
+.mobile-studentlist .table-container .row-cell {
+  padding: 5px;
+}
+
+.student-list .table-container .done-button {
+  color: green;
+}
+
+.student-list .table-container .close-button {
+  color: #d5263f;
+}
+
+.student-list .table-container .next-button {
+  color: #d5263f;
+}
+
+.student-list .search-button {
+  background-color: #d5263f;
+  width: 90px;
+  height: 40px;
+}
+
+.universityfeedback-container .student-rating-outer {
+  padding: 1rem 0 2rem;
+}
+
+.universityfeedback-container .button-box {
+  display: flex;
+  justify-content: center;
+  margin-top: 4rem;
+}
+
+.universityfeedback-container .done-btn {
+  background-color: #d5263f;
+  width: 150px;
+  height: 40px;
+}
+
+.universityfeedback-container .heading-feedback
+{
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.mobile-universityfeedback .heading-feedback {
+  font-size: 0.7rem;
+}
+
+.mobile-universityfeedback .student-rating-outer .unistudrating-container .rating-behaviour {
+  font-size: 12px;
+}
+
+.student-search {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.studentCheckin .name {
+  color: #d5263f;
+  font-weight: 600;
+  padding-bottom: 0.5rem;
+}
+
+.mobile-studentCheckin .name {
+  font-size: 1rem;
+}
+
+.studentCheckin .black-head {
+  color: #000;
+}
+
+.studentCheckin .checkin-stu .table-container {
+  min-width: 650px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.studentCheckin .checkin-stu .table-container .row-cell {
+  font-family: "Montserrat", sans-serif;
+}
+
+.studentCheckin .checkin-stu .table-container .table-body {
+  background-color: #f0f0f0;
+}
+
+.studentCheckin .button-box {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  margin: 40px 0 10px;
+}
+
+.studentCheckin .checkin-box {
+  display: flex;
+  align-items: center;
+}
+
+.studentCheckin .button-box .check-button {
+  background-color: #d5263f;
+  width: 190px;
+  height: 40px;
+}
+
+.mobile-studentCheckin .button-box .check-button {
+  width: 150px;
+  padding: 6px;
+  font-size: 0.6rem;
+}
+
+.studentCheckin .checkin-box .note {
+  color: #d5263f;
+  margin-right: 10px;
+}
+
+.mobile-studentCheckin .checkin-box .note {
+  margin-right: 0;
+}
+
+.tab-studentCheckin .checkin-box .note {
+  font-size: 12px;
+}
+
+.interactionFeedback .name {
+  font-weight: 600;
+  padding:0.5rem 0.3rem;
+  font-size: 1rem;
+  font-family: "Montserrat", sans-serif
+}
+
+.mobile-interactionFeedback .name {
+  font-size: 0.8rem;
+}
+
+.small-mobile-interactionFeedback .name {
+  font-size: 0.6rem;
+}
+
+.interactionFeedback .name .black-head {
+  color: #000;
+}
+
+.interactionFeedback .updated-checkin .table-container {
+  /* min-width: 650px; */
+  font-family: "Montserrat", sans-serif;
+}
+
+.interactionFeedback .updated-checkin .table-container .row-cell {
+  font-family: "Montserrat", sans-serif;
+}
+
+.interactionFeedback .updated-checkin .table-container .updatedrows-body {
+  background-color: #f0f0f0;
+}
+
+.interactionFeedback .details-grid .edit-btn {
+  background-color: #d5263f;
+  width: 150px;
+  height: 40px;
+  margin-bottom: 20px;
+}
+
+.interactionFeedback .details-grid .grid-body {
+  background: #f0f0f0;
+}
+
+.interactionFeedback .details-grid .grid-body .radio-group {
+  gap: 10px;
+}
+
+.interactionFeedback .details-grid .grid-body .radio-group .form-control {
+  margin-left: 5px;
+}
+
+.interactionFeedback .radio-group .radio {
+  &.Mui-checked {
+    color: #d5263f;
+  }
+
+  &:hover {
+    color: #d5263f;
+  }
+}
+
+.interactionFeedback .details-grid .checkin-btn .submit-btn {
+  background-color: #d5263f;
+  width: 150px;
+  height: 40px;
+}
+
+.MuiFormControlLabel-asterisk {
+  display: none;
+}
+
+.interactionFeedback .details-grid .table-container {
+  background-color: #f0f0f0;
+}
+
+.interactionFeedback .details-grid .table-container .radio-option {
+  font-size: 1rem;
+}
+
+.interactionFeedback .details-grid .table-container .radio-option .required-sign {
+  color: #d5263f;
+  font-size: 14px;
+}
+

@@ -1,0 +1,78 @@
+export const checkinHeader = [
+  { id: "uniqueid", label: "Unique Id", align: "" },
+  { id: "Student1023", label: "Student1023", align: "left" },
+];
+
+export const rowDatas = [
+  {
+    id: "Name",
+    data: "Student1",
+  },
+  {
+    id: "Level Of Study",
+    data: "Under Graduate",
+  },
+  {
+    id: "Specialization",
+    data: "Accounts",
+  },
+  {
+    id: "Registration type",
+    data: "Fast Track",
+  },
+  {
+    id: "Status",
+    data: "Fast Track - Completed",
+  },
+  {
+    id: "University desk check-in ",
+    data: "Yet to start",
+  },
+];
+
+// export const uniAllList = [
+//   "Alliance University",
+//   "Atria Institute of Technology",
+//   "Azim Premji University",
+//   "Bangalore University",
+//   "Bengaluru City University",
+//   "Bengaluru Dr. B.R. Ambedkar School of Economics University",
+//   "Bengaluru North University",
+//   "Christ University Bengaluru",
+//   "Chanakya University Bangalore",
+//   "CMR University Bangalore",
+//   "Dayananda Sagar University Bangalore",
+//   "Garden City University",
+//   "Indian Institute of Science",
+//   "IIIT Technology Bangalore",
+//   "Jawaharlal Nehru Centre for Advanced Scientific Research Bangalore",
+//   "Karnataka Samskrit University Bangalore",
+//   "Maharani Cluster University",
+//   "M.S. Ramaiah University of Applied Sciences Bangalore",
+//   "Nrupathunga University Bangalore",
+//   "National law School of India University Bangalore",
+//   "PES University Bangalore",
+//   "Presidency University Bangalore",
+//   "Rai Technology University",
+//   "Rajiv Gandhi University of Health Sciences",
+//   "Reva University Bangalore",
+//   "RV University Bangalore",
+//   "Swami Vivekananda Yoga Anusandhana Samsthana Bangalore",
+//   "The University of Trans-Disciplinary Health Sciences and Technology Bangalore",
+//   "University of Agricultural Sciences Bangalore",
+//   "Vidyashilp University Bangalore",
+//   "IIM Bangalore",
+//   "Jain University",
+//   "NIMHANS Bangalore",
+//   "Transdisciplinary University",
+//   "Ramaiah Institute of Technology",
+//   "Ramaiah Medical College",
+//   "Karnataka State Open University",
+//   "Kuvempu University Bangalore",
+//   "Manipal University Bangalore",
+//   "SVKM's NMIMS Bangalore",
+//   "Symbiosis International University Bangalore",
+//   "St. Joseph's University Bangalore",
+//   "Visvesvaraya Technological University Bangalore",
+//   "Others",
+// ];

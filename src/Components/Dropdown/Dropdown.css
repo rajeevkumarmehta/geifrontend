@@ -1,0 +1,18 @@
+.eventdrop {
+  margin-top: 50px !important;
+}
+
+.css-15jws13-MuiFormLabel-root-MuiInputLabel-root {
+  padding: 0 5px !important;
+}
+
+.css-1yk1gt9-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root.Mui-focused
+  .MuiOutlinedInput-notchedOutline, .css-fvipm8.Mui-focused .MuiOutlinedInput-notchedOutline{
+  border-color: #d5263f !important;
+}
+
+#study {
+  background-color: white;
+  padding: 0 0.3rem;
+}
+

@@ -1,0 +1,269 @@
+.countrydesk-container {
+  width: 300px;
+}
+
+.tab-view-body .right-box .countrydesk-container {
+  width: 372px;
+}
+
+.mobile-view-body .right-box .countrydesk-container {
+  padding-top: 0;
+  width: 300px;
+}
+
+.countrydesk-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.countrydesk-container h2 {
+  margin-bottom: 30px;
+}
+
+.tab-view-body .countrydesk-container h2 {
+  font-size: 1.2rem;
+}
+
+.countrydesk-container h2 span {
+  color: #d5263f;
+}
+
+.countrydesk-container .countrydesk-form .button {
+  margin-top: 2rem;
+  background-color: #d5263f;
+  width: 300px;
+  height: 40px;
+}
+
+.tab-view-body .right-box .countrydesk-container .button {
+  width: 372px;
+}
+
+.mobile-view-body .right-box .countrydesk-container .button {
+  width: 300px;
+}
+
+.css-15jws13-MuiFormLabel-root-MuiInputLabel-root {
+  background-color: #fff;
+}
+
+.delegates-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.country-studlist-container .table {
+  padding-top: 0.3rem;
+}
+
+.mobile-country-studlist .student-counting {
+  font-size: 0.8rem;
+}
+
+.smallest-mobile-country-studlist .student-counting {
+  font-size: 0.6rem;
+}
+
+
+.country-studlist-container .search-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.country-studlist-container .search-box .search-btn {
+  background-color: #d5263f;
+  width: 90px;
+  height: 40px;
+}
+
+.country-studlist-container .table-container {
+  min-width: 650px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.country-studlist-container .table-container .refresh-btn {
+  cursor: pointer;
+  appearance: none;
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+.country-studlist-container .table-container .table-body {
+  background-color: #f0f0f0;
+}
+
+.country-studlist-container .table-container .head-cell {
+  font-family: "Montserrat", sans-serif;
+}
+
+.tab-country-studlist .table-container .head-cell {
+  font-size: 0.75rem;
+}
+
+.tab-country-studlist .table-container .row-cell {
+  font-size: 0.75rem;
+}
+
+.country-studlist-container .table-container .next-button {
+  color: #d5263f;
+}
+
+.country-studlist-container .table .table-container .table-body .loader {
+  display: flex;
+  justify-content: center;
+}
+
+.mobile-country-studlist .custom-input label {
+  font-size: 11px;
+}
+
+.mobile-country-studlist .css-14lo706>span {
+  width: 80px;
+}
+
+.small-mobile-country-studlist .custom-input label {
+  font-size: 10px;
+}
+
+.small-mobile-country-studlist .css-14lo706>span {
+  width: 105px;
+}
+
+.smallest-mobile-country-studlist .custom-input label {
+  font-size: 8px;
+}
+
+.smallest-mobile-country-studlist .css-14lo706>span {
+  width: 105px;
+}
+
+.smallest-mobile-country-studlist .student-search .search-icon {
+  font-size: 1rem;
+}
+
+.smallest-mobile-country-studlist .student-counting {
+  font-size: 0.6rem;
+}
+
+.mobile-country-studlist .custom-input .MuiOutlinedInput-input {
+  font-size: 11px;
+}
+
+.small-mobile-country-studlist .custom-input .MuiOutlinedInput-input {
+  font-size: 10px;
+}
+
+.smallest-mobile-country-studlist .custom-input .MuiOutlinedInput-input {
+  font-size: 8px;
+}
+
+.add-desk-container .table-container {
+  font-family: "Montserrat", sans-serif;
+}
+
+.add-desk-container .table-container .table-body {
+  background-color: #f0f0f0;
+}
+
+.add-desk-container .table-container .head-cell {
+  font-family: "Montserrat", sans-serif;
+}
+
+.add-desk-container .submit {
+  background-color: #d5263f;
+  width: 100px;
+  height: 40px;
+}
+
+.stud-interaction-container .name-container {
+  position: relative;
+}
+
+.mobile-student-interaction .name-container .student-name{
+  font-size: 1rem;
+}
+
+.stud-interaction-container .name-container .icon {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.stud-interaction-container .exam-container {
+  background-color: #f0f0f0;
+  padding: 0.5rem 1rem;
+}
+
+.stud-interaction-container .table-container {
+  /* min-width: 650px; */
+  font-family: "Montserrat", sans-serif;
+}
+
+.stud-interaction-container .table-container .head-cell {
+  font-family: "Montserrat", sans-serif;
+}
+
+.stud-interaction-container .table-container .table-body {
+  background-color: #f0f0f0;
+}
+
+.stud-interaction-container .details-grid .grid-table-body {
+  background: #f0f0f0;
+}
+
+.stud-interaction-container .details-grid .radio-group-outer {
+  gap: 10px;
+}
+
+.stud-interaction-container .details-grid .radio-group-inner {
+  gap: 10px;
+}
+
+.stud-interaction-container .details-grid .radio {
+  &.Mui-checked {
+    color: #d5263f;
+  }
+
+  &:hover {
+    color: #d5263f;
+  }
+}
+
+.stud-interaction-container .details-grid .radio-group-inner .form-control {
+  margin-left: 5px;
+}
+
+.stud-interaction-container .remark {
+  width: 100%;
+  padding: 5px;
+}
+
+.stud-interaction-container .submit {
+  background-color: #d5263f;
+  width: 100px;
+  height: 40px;
+}
+
+.forgot-password {
+  width: 100%;
+  padding: 0.5rem 0 2rem;
+  text-align: end;
+  cursor: pointer;
+}
+
+.forgot-password span {
+  color: #d5263f;
+}
+
+#study {
+  background-color: white;
+  padding: 0 0.3rem;
+}
+#desk {
+  background-color: white;
+  padding: 0 0.3rem;
+}

@@ -1,0 +1,44 @@
+.undefined {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  /* height: 70vh; */
+}
+
+.undefined .go-back .back-btn
+{
+  background-color: #D5263F;
+  width: 250px;
+  height: 40px;
+}
+
+.notFound img {
+  width: 400px;
+  position: relative;
+  transition: transform 0.5s ease;
+  animation: moveUpDown 2s infinite alternate ease-in-out;
+}
+
+@keyframes moveUpDown {
+  0% {
+    transform: translateY(0);
+  }
+
+  100% {
+    transform: translateY(10px);
+  }
+}
+
+.mobile-undefined
+{
+  flex-direction: column;
+}
+
+.mobile-undefined img {
+  width: 300px;
+}
+
+.mobile-undefined .go-back {
+  padding-top: 5rem;
+}

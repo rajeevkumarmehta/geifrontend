@@ -1,0 +1,460 @@
+.home-btn {
+  color: whitesmoke;
+  padding: 8px 20px;
+  font-size: 20px;
+  background: #d5263f;
+  border: 1.5px solid #d5263f;
+  letter-spacing: 1px;
+  font-weight: 500;
+  display: flex;
+  flex-wrap: wrap;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.home-btn:hover {
+  background-color: white;
+  color: black;
+  transition: all 0.5s ease;
+}
+
+.login-btn button {
+  width: 300px;
+  font-size: 19px;
+  padding: 13px 20px;
+  outline: none;
+  border: none;
+  border-radius: 11px;
+  font-weight: 600;
+  color: #d5263f;
+  cursor: pointer;
+}
+
+.login-btn button:hover {
+  transition: all 0.5s ease;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.custom-input label {
+  padding: 0 5px;
+  color: #d5263f;
+}
+
+.custom-input label.Mui-focused {
+  color: black;
+}
+
+.custom-input label {
+  color: #d5263f;
+  font-size: 18px;
+  font-weight: 500;
+  background-color: white;
+}
+
+.mobile-studentlist .custom-input label {
+  font-size: 11px;
+}
+
+.mobile-studentlist .css-14lo706>span {
+  width: 80px;
+}
+
+.mobile-studentlist .student-counting {
+  font-size: 0.8rem;
+}
+
+.small-mobile-studentlist .custom-input label {
+  font-size: 10px;
+}
+
+.small-mobile-studentlist .css-14lo706>span {
+  width: 105px;
+}
+
+.smallest-mobile-studentlist .custom-input label {
+  font-size: 8px;
+}
+
+.smallest-mobile-studentlist .css-14lo706>span {
+  width: 105px;
+}
+
+.smallest-mobile-studentlist .student-search .search-icon {
+  font-size: 1rem;
+}
+
+.smallest-mobile-country-studlist .search-box .search-icon {
+  font-size: 1rem;
+}
+
+.smallest-mobile-studentlist .student-counting {
+  font-size: 0.6rem;
+}
+
+.custom-input .Mui-focused .MuiInput-underline:after {
+  border-color: black;
+}
+
+.custom-input .MuiOutlinedInput-root {
+  & fieldset {
+    border: 2px solid black;
+    border-radius: 11px;
+  }
+
+  &:hover fieldset {
+    border-color: black;
+    /* Change outline color on hover */
+  }
+
+  &.Mui-focused fieldset {
+    border-color: #d5263f;
+    /* Change outline color when focused */
+  }
+}
+
+.custom-input .MuiOutlinedInput-input {
+  color: black;
+  font-size: 18px;
+  font-weight: 100;
+}
+
+.mobile-studentlist .custom-input .MuiOutlinedInput-input {
+  font-size: 11px;
+}
+
+.small-mobile-studentlist .custom-input .MuiOutlinedInput-input {
+  font-size: 10px;
+}
+
+.smallest-mobile-studentlist .custom-input .MuiOutlinedInput-input {
+  font-size: 8px;
+}
+
+.back {
+  background-color: gainsboro;
+  border-radius: 100px;
+  padding: 6px;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* margin: 1rem 0 0 0rem; */
+  font-size: 16px;
+}
+
+.back:hover {
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.5s ease;
+}
+
+.back .icon {
+  color: #d5263f;
+}
+
+.css-ahj2mt-MuiTypography-root {
+  /* font-family: "Montserrat", sans-serif !important; */
+}
+
+.css-12wnr2w-MuiButtonBase-root-MuiCheckbox-root.Mui-checked {
+  color: #d5263f !important;
+}
+
+.css-d0uhtl {
+  width: 150px;
+}
+
+.th:last-child {
+  display: none;
+}
+
+.css-ubdvy1-MuiRating-root {
+  width: fit-content;
+}
+
+.or-tag {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  width: 300px;
+}
+
+.or-tag .hr {
+  width: 100%;
+  margin: 0
+}
+
+.or-tag .or-text {
+  flex-grow: 1;
+  text-align: center;
+  padding: 0 10px;
+  color: gainsboro;
+}
+
+/* .table-container .table-cell {
+  font-family: "Montserrat, sans-serif";
+} */
+
+.table-container .table-body {
+  background-color: #f0f0f0;
+}
+
+.table-container .table-body .edit-button {
+  color: #d5263f;
+}
+
+.table-container .checkbox {
+  &.Mui-checked {
+    color: #d5263f
+  }
+
+  & .MuiSvgIcon-root {
+    border-width: 2px;
+    border-color: #000;
+  }
+}
+
+.ratingfeedback-container .rating-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ratingfeedback-container .rating-container .ratingfeedback-rating {
+  color: #d5263f;
+  gap: 1rem;
+
+  & .MuiRating-icon {
+    font-size: 106px;
+  }
+}
+
+.ratingfeedback-container .star-icon {
+  opacity: 0.55;
+}
+
+.tab-eventfeedback .ratingfeedback-container .ratingfeedback-rating {
+  gap: 0.5rem;
+
+  & .MuiRating-icon {
+    font-size: 86px;
+  }
+}
+
+.mobile-eventfeedback .ratingfeedback-container .ratingfeedback-rating {
+  gap: 0;
+
+  & .MuiRating-icon {
+    font-size: 56px;
+  }
+}
+
+.studentrating-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.studentrating-container .studentrating-rating {
+  color: #d5263f;
+  gap: 1rem;
+
+  & .MuiRating-icon {
+    font-size: 106px;
+  }
+}
+
+.studentrating-container .star-icon {
+  opacity: 0.55;
+}
+
+.tab-studentfeedback .studentrating-container .studentrating-rating {
+  gap: 0.5rem;
+
+  & .MuiRating-icon {
+    font-size: 86px;
+  }
+}
+
+.mobile-studentfeedback .studentrating-container .studentrating-rating {
+  gap: 0;
+
+  & .MuiRating-icon {
+    font-size: 56px;
+  }
+}
+
+.form-container .comment {
+  width: 100%;
+  padding: 5px;
+  height: 100px;
+}
+
+.ratingfeedback-container .button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 4rem;
+}
+
+.ratingfeedback-container .button-container .submit {
+  background-color: #D5263F;
+  width: 150px;
+  height: 40px;
+}
+
+.form-container .form-group {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 1rem;
+}
+
+.unistudrating-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.unistudrating-container .unistudrating-rating {
+  color: #d5263f;
+  gap: 1rem;
+
+  & .MuiRating-icon {
+    font-size: 106px;
+  }
+}
+
+.unistudrating-container .star-icon {
+  opacity: 0.55;
+}
+
+.tab-universityfeedback .unistudrating-container .unistudrating-rating {
+  gap: 0.5rem;
+
+  & .MuiRating-icon {
+    font-size: 86px;
+  }
+}
+
+.mobile-universityfeedback .unistudrating-container .unistudrating-rating {
+  gap: 0;
+
+  & .MuiRating-icon {
+    font-size: 56px;
+  }
+}
+
+.heading-container .heading-box {
+  font-weight: 600;
+  font-size: 2.7rem;
+  padding: 2rem 0;
+}
+
+.tab-heading-container .heading-box {
+  font-size: 2.2rem;
+}
+
+.mobile-heading-container .heading-box {
+  font-size: 1.6rem;
+}
+
+.heading-container .heading-box .black-head {
+  color: black;
+}
+
+.inner-selection .country-box {
+  color: #000;
+
+  &.Mui-focused {
+    color: #d5263f;
+  }
+}
+
+.inner-selection .specialization-box {
+  color: #000;
+
+  &.Mui-focused {
+    color: #d5263f;
+  }
+}
+
+.inner-selection .table-container .table .table-body .row-box {
+
+  &:last-child td,
+  &:last-child th {
+    border: 0;
+  }
+}
+
+.loading-box {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.button-loading
+{
+  color: #fff;
+  /* height: 10vh; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column; 
+}
+
+.forgot-container {
+  width: 300px;
+  height: 200px;
+}
+
+.tab-view-body .right-box .forgot-container {
+  width: 372px;
+}
+
+.mobile-view-body .right-box .forgot-container {
+  width: 300px;
+}
+
+.forgot-container h2 {
+  margin-bottom: 30px;
+}
+
+.tab-view-body .forgot-container h2 {
+  font-size: 1.2rem;
+}
+
+.forgot-container h2 span {
+  color: #d5263f;
+}
+
+.forgot-container .button {
+  margin-top: 2rem;
+  background-color: #d5263f;
+  width: 300px;
+  height: 40px;
+}
+
+.tab-view-body .right-box .forgot-container .button {
+  width: 372px;
+}
+
+.mobile-view-body .right-box .forgot-container .button {
+  width: 300px;
+}
+
+.forgot-container .forgot-password {
+  width: 100%;
+  padding: 0.5rem 0 2rem;
+  text-align: end;
+  cursor: pointer;
+}
+
+.forgot-container .forgot-password span {
+  color: #d5263f;
+}
